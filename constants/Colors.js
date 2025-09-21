@@ -1,0 +1,31 @@
+
+export default {
+  light: {
+    background: '#FFFFFF',
+    card: '#FFFFFF',
+    text: '#1F2937',
+    textSecondary: '#6B7280',
+    tint: '#6366F1',
+    tabIconDefault: '#9CA3AF',
+    tabBar: '#FFFFFF',
+    border: '#E5E7EB',
+    success: '#10B981',
+    warning: '#F59E0B',
+    danger: '#EF4444',
+    info: '#3B82F6',
+  },
+  dark: {
+    background: '#111827',
+    card: '#1F2937',
+    text: '#F9FAFB',
+    textSecondary: '#9CA3AF',
+    tint: '#818CF8',
+    tabIconDefault: '#6B7280',
+    tabBar: '#1F2937',
+    border: '#374151',
+    success: '#10B981',
+    warning: '#F59E0B',
+    danger: '#EF4444',
+    info: '#3B82F6',
+  },
+};
