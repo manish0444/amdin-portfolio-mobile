@@ -6,7 +6,7 @@ export default function TabLayout() {
   return (
     <Tabs
       screenOptions={{
-        headerShown: false, // 👈 hides the top header for all tabs
+        headerShown: false, 
         tabBarActiveTintColor: '#2563eb',
         tabBarInactiveTintColor: '#6b7280',
       }}>
